@@ -1,5 +1,9 @@
 # JAK-Covid-19-Tracker-App
 
+[View App](https://jak-covid19-tracker.netlify.app)
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/94fe7093-05af-4e32-b8ab-447c3977b148/deploy-status)](https://app.netlify.com/sites/jak-covid19-tracker/deploys)
+
 In the project directory, you can run:
 
 ### `npm install`
